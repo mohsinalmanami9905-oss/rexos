@@ -38,8 +38,7 @@ p{margin:0 0 14px}
 figure{margin:0 0 30px}
 figure img{width:100%;height:auto;display:block;border:1px solid #D5DCE6;border-radius:6px;background:#060F1C}
 figcaption{font-size:14.5px;color:#4A5B77;margin-top:8px}
-.shots{display:grid;grid-template-columns:1fr 1fr;gap:26px 28px;align-items:start}
-.shots .wide{grid-column:1/-1}
+.shots{display:block}
 .label{font-size:13.5px;color:#667791;margin:-6px 0 0}
 ul.s{margin:0 0 14px;padding-left:20px}
 ul.s li{margin:0 0 8px;color:#33445E}
@@ -51,7 +50,7 @@ ol.steps li{margin:0 0 12px;color:#33445E}
 .src a,.contact a{color:#2F4A72}
 footer{margin-top:46px;background:#060F1C;color:#8C9CB5;font-size:13.5px;padding:22px 0}
 footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:700px){body{font-size:16.5px}.grid,.fig,.shots{grid-template-columns:1fr}.fig b{font-size:46px}section{padding-top:38px}.hero{padding-bottom:44px}}
+@media(max-width:700px){body{font-size:16.5px}.grid,.fig{grid-template-columns:1fr}.fig b{font-size:46px}section{padding-top:38px}.hero{padding-bottom:44px}}
 </style></head><body>
 <div class="hero"><div class="w">
 <img class="logo" src="logo.svg" alt="Rexos"><p class="tag">Critical Care Intelligence</p>
@@ -84,10 +83,9 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section><h2>Rexos in use</h2>
 <div class="shots">
-<figure class="wide"><a href="img/command.webp"><img src="img/command.webp" width="1600" height="938" alt="Rexos command centre showing every bed in a unit" loading="lazy"></a><figcaption>The command centre lists every bed in the unit with vital signs, severity and open tasks.</figcaption></figure>
-<figure><a href="img/overview.webp"><img src="img/overview.webp" width="1600" height="675" alt="Bedside overview with organ system tiles" loading="lazy"></a><figcaption>Bedside overview. Each organ system shows its latest value and the time it was recorded.</figcaption></figure>
+<figure><a href="img/command.webp"><img src="img/command.webp" width="1600" height="938" alt="Rexos command centre showing every bed in a unit" loading="lazy"></a><figcaption>The command centre lists every bed in the unit with vital signs, severity and open tasks.</figcaption></figure>
+<figure><a href="img/overview.webp"><img src="img/overview.webp" width="1600" height="675" alt="Bedside overview with organ system tiles" loading="lazy"></a><figcaption>Bedside overview. Each organ system shows its latest value and when it was recorded.</figcaption></figure>
 <figure><a href="img/calculators.webp"><img src="img/calculators.webp" width="1600" height="726" alt="Calculated clinical values for one patient" loading="lazy"></a><figcaption>Calculated values with units, worked out from the recorded data.</figcaption></figure>
-<figure class="wide"><a href="img/report.webp"><img src="img/report.webp" alt="Decision support report for a simulated patient" loading="lazy"></a><figcaption>A decision support report. Each recommendation cites its guideline and waits for the physician's signature.</figcaption></figure>
 </div>
 <p class="label">Demonstration data. Patients and clinicians shown are fictitious.</p></section>
 
