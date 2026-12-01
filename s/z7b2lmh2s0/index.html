@@ -14,11 +14,11 @@
 html{background:#fff}
 body{margin:0;font-family:Plex,system-ui,sans-serif;color:#1B2A41;line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
 .w{max-width:960px;margin:0 auto;padding:0 22px}
-.hero{background:#060F1C;color:#EAF0F7;padding:30px 0 56px}
+.hero{background:#060F1C;color:#EAF0F7;padding:26px 0 40px}
 .hero img.logo{height:40px;display:block}
 .hero .tag{margin:6px 0 0;font-size:13px;color:#8AA1C3;letter-spacing:.02em}
-h1{font-weight:300;font-size:clamp(30px,5.6vw,50px);line-height:1.12;letter-spacing:-.015em;margin:44px 0 18px;max-width:780px}
-.hero p.sub{font-size:clamp(17px,2.2vw,20px);color:#C7D3E3;font-weight:300;max-width:640px;margin:0 0 28px}
+h1{font-weight:300;font-size:clamp(28px,4.6vw,44px);line-height:1.12;letter-spacing:-.015em;margin:26px 0 12px;max-width:780px}
+.hero p.sub{font-size:clamp(17px,2.2vw,20px);color:#C7D3E3;font-weight:300;max-width:640px;margin:0 0 22px}
 .btn{display:inline-block;background:#526A8C;color:#fff;text-decoration:none;font-weight:500;font-size:15px;padding:12px 22px;border-radius:6px}
 .btn.ghost{background:none;border:1px solid #526A8C;color:#1B2A41}
 section{padding:46px 0 6px}
@@ -31,13 +31,13 @@ p{margin:0 0 14px}
 .grid .full{grid-column:1/-1}
 .fig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:22px 0 14px}
 .fig div{border-top:2px solid #526A8C;padding-top:12px}
-.fig b{display:block;font-size:52px;font-weight:300;line-height:1;color:#0B1E3A;letter-spacing:-.02em;margin-bottom:8px}
-.fig span{font-size:15.5px;color:#33445E;display:block}
+.fig b{font-weight:600;color:#0B1E3A}
+.fig span{font-size:16.5px;color:#33445E;display:block}
 .fig small{display:block;margin-top:6px;font-size:13.5px;color:#667791}
 .plain{font-size:15.5px;color:#33445E}
-figure{margin:0 0 30px}
-figure img{width:100%;height:auto;display:block;border:1px solid #D5DCE6;border-radius:6px;background:#060F1C}
-figcaption{font-size:14.5px;color:#4A5B77;margin-top:8px}
+figure{margin:0 0 34px}figure .shot{margin-bottom:10px}
+.shot{display:block;border:1px solid #C9D2DF;border-radius:8px;overflow:hidden;box-shadow:0 8px 28px rgba(6,15,28,.16);background:#060F1C;line-height:0}.shot img{width:100%;height:auto;display:block}.hero-shot{margin-top:30px;border-color:#22344F;box-shadow:0 10px 36px rgba(0,0,0,.45)}
+figcaption{max-width:760px;font-size:14.5px;color:#4A5B77;margin-top:8px}
 .shots{display:block}
 .label{font-size:13.5px;color:#667791;margin:-6px 0 0}
 ul.s{margin:0 0 14px;padding-left:20px}
@@ -50,20 +50,16 @@ ol.steps li{margin:0 0 12px;color:#33445E}
 .src a,.contact a{color:#2F4A72}
 footer{margin-top:46px;background:#060F1C;color:#8C9CB5;font-size:13.5px;padding:22px 0}
 footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:700px){body{font-size:16.5px}.grid,.fig{grid-template-columns:1fr}.fig b{font-size:46px}section{padding-top:38px}.hero{padding-bottom:44px}}
+@media(max-width:700px){body{font-size:16.5px}.grid,.fig{grid-template-columns:1fr}section{padding-top:38px}.hero{padding:20px 0 28px}.hero-shot{margin-top:22px}h1{margin-top:20px}.btn{padding:11px 18px}}
 </style></head><body>
 <div class="hero"><div class="w">
 <img class="logo" src="logo.svg" alt="Rexos"><p class="tag">Critical Care Intelligence</p>
 <h1>Safer, faster ICU decisions with the whole patient on one screen.</h1>
-<p class="sub">Rexos is specialized clinical AI built for intensive care. The decision always stays with the physician.</p>
+<p class="sub">Specialized clinical AI for intensive care. The decision stays with the physician.</p>
 <a class="btn" href="Rexos_Brochure.pdf">Download the brochure (PDF)</a>
+<a class="shot hero-shot" href="img/hero.webp"><picture><source media="(max-width:700px)" srcset="img/hero-m.webp" width="900" height="804"><img src="img/hero.webp" width="2000" height="913" alt="Rexos command centre showing every bed in the unit with live vital signs and severity tiers" loading="eager" fetchpriority="high"></picture></a>
 </div></div>
 <div class="w">
-
-<section><h2>What Rexos is</h2><div class="narrow">
-<p>Rexos is an intensive care platform with specialized clinical AI. It gathers the work of every discipline on one patient record: physicians, nurses, pharmacists, respiratory therapists and the rest of the team.</p>
-<p>Calculations are deterministic and validated. There are 164 clinical calculators and scores, and 67 of them are computed automatically from the record. Decision support is structured and cited, and the physician reviews and signs it before it enters the chart. Rexos Assistant answers questions by text or voice, using only the record of the patient in front of it.</p>
-</div></section>
 
 <section><h2>What it means for the hospital</h2>
 <div class="grid">
@@ -74,20 +70,27 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="full"><h3>Data control</h3><p>Rexos is designed to run on the hospital's own servers, so patient data stays inside the hospital. Access is role-based and every action is recorded in a full audit trail.</p></div>
 </div></section>
 
+<section><h2>The AI review, ready for the physician to decide</h2>
+<figure class="big"><a class="shot" href="img/decision-support.webp"><img src="img/decision-support.webp" width="1800" height="1062" alt="Decision support report for one patient with a bottom line, safety findings and options by due time" loading="lazy"></a><figcaption>Decision support for one patient. Rexos reads the whole record, checks it, runs the calculators and composes a review with the options ordered by due time. Nothing is ordered until the physician signs.</figcaption></figure></section>
+
 <section><h2>What published studies show</h2>
 <p class="narrow">These figures come from published studies of AI-supported and digital ICU systems. They are not Rexos results.</p>
 <div class="fig">
-<div><b>20%</b><span>shorter length of stay in a randomized controlled trial of an AI-based alert system in intensive care.</span><small>Shimabukuro et al., 2017</small></div>
-<div><b>85%</b><span>fewer prescribing errors after an ICU moved from paper to computerized order entry with decision support.</span><small>Prgomet et al., 2017</small></div>
+<div><span><b>20%</b> shorter length of stay in a randomized controlled trial of an AI-based alert system in intensive care.</span><small>Shimabukuro et al., 2017</small></div>
+<div><span><b>85%</b> fewer prescribing errors after an ICU moved from paper to computerized order entry with decision support.</span><small>Prgomet et al., 2017</small></div>
 </div></section>
 
 <section><h2>Rexos in use</h2>
 <div class="shots">
-<figure><a href="img/command.webp"><img src="img/command.webp" width="1600" height="938" alt="Rexos command centre showing every bed in a unit" loading="lazy"></a><figcaption>The command centre lists every bed in the unit with vital signs, severity and open tasks.</figcaption></figure>
-<figure><a href="img/overview.webp"><img src="img/overview.webp" width="1600" height="675" alt="Bedside overview with organ system tiles" loading="lazy"></a><figcaption>Bedside overview. Each organ system shows its latest value and when it was recorded.</figcaption></figure>
-<figure><a href="img/calculators.webp"><img src="img/calculators.webp" width="1600" height="726" alt="Calculated clinical values for one patient" loading="lazy"></a><figcaption>Calculated values with units, worked out from the recorded data.</figcaption></figure>
+<figure><a class="shot" href="img/overview.webp"><img src="img/overview.webp" width="1800" height="1004" alt="Patient overview with 48 hour trends and organ system tiles" loading="lazy"></a><figcaption>Patient overview. Forty-eight hours of trends, with each organ system showing its latest value and when it was recorded.</figcaption></figure>
+<figure><a class="shot" href="img/calculators.webp"><img src="img/calculators.webp" width="1800" height="972" alt="Calculated clinical values for one patient" loading="lazy"></a><figcaption>Calculated values with units, worked out from the recorded data.</figcaption></figure>
 </div>
 <p class="label">Demonstration data. Patients and clinicians shown are fictitious.</p></section>
+
+<section><h2>What Rexos is</h2><div class="narrow">
+<p>Rexos is an intensive care platform with specialized clinical AI. It gathers the work of every discipline on one patient record: physicians, nurses, pharmacists, respiratory therapists and the rest of the team.</p>
+<p>Calculations are deterministic and validated. There are 164 clinical calculators and scores, and 67 of them are computed automatically from the record. Decision support is structured and cited, and the physician reviews and signs it before it enters the chart. Rexos Assistant answers questions by text or voice, using only the record of the patient in front of it.</p>
+</div></section>
 
 <section><h2>Safety and governance</h2><div class="narrow">
 <ul class="s">
